@@ -4,7 +4,7 @@ import Rozhrani.IDopravniProstredek;
 import Rozhrani.ISpotrebaPaliva;
 
 public class Kamion extends Vozidlo implements IDopravniProstredek, ISpotrebaPaliva {
-    public Kamion(double znacka, double spotreba) {
+    public Kamion(String znacka, double spotreba) {
         super(znacka, spotreba);
     }
 
@@ -19,5 +19,10 @@ public class Kamion extends Vozidlo implements IDopravniProstredek, ISpotrebaPal
     @Override
     public double spotrebaPaliva() {
         return getSpotreba();
+    }
+
+    @Override
+    public String toString() {
+        return "znacka   " + getZnacka() + "spotreba   " + getSpotreba();
     }
 }

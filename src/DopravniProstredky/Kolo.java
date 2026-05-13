@@ -21,4 +21,10 @@ public class Kolo implements IDopravniProstredek {
     public String pohyb() {
         return "Jezdim po cyklostezce ";
     }
+
+
+    @Override
+    public String toString() {
+        return "znacka   " + getZnacka() ;
+    }
 }

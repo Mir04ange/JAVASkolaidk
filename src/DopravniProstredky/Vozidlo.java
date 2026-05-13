@@ -1,19 +1,19 @@
 package DopravniProstredky;
 
 public class Vozidlo {
-    private double znacka;
+    private String znacka;
     private double spotreba;
 
-    public Vozidlo(double znacka, double spotreba) {
+    public Vozidlo(String znacka, double spotreba) {
         this.znacka = znacka;
         this.spotreba = spotreba;
     }
 
-    public double getZnacka() {
+    public String getZnacka() {
         return znacka;
     }
 
-    public void setZnacka(double znacka) {
+    public void setZnacka(String znacka) {
         this.znacka = znacka;
     }
 

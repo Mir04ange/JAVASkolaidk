@@ -1,11 +1,11 @@
-package DopravniProstredky;
+ package DopravniProstredky;
 
 import Rozhrani.IDopravniProstredek;
 import Rozhrani.ISpotrebaPaliva;
 
 public class Auto  extends Vozidlo implements IDopravniProstredek, ISpotrebaPaliva {
 
-    public Auto(double znacka, double spotreba) {
+    public Auto(String znacka, double spotreba) {
         super(znacka, spotreba);
     }
 
@@ -18,5 +18,10 @@ public class Auto  extends Vozidlo implements IDopravniProstredek, ISpotrebaPali
     @Override
     public double spotrebaPaliva() {
         return getSpotreba();
+    }
+
+    @Override
+    public String toString() {
+        return "znacka   " + getZnacka() + "spotreba    " + getSpotreba();
     }
 }
